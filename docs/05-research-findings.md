@@ -32,3 +32,22 @@ Visuele analyse met Playwright-screenshots (desktop + mobiel) van bereikbare sit
 
 ## Update: concurrentieplatforms
 Toegestaan gemaakt: Booking.com, Tripadvisor (BR), Vrbo. Resultaat: Booking.com geeft een kort antwoord (202, ~9 kB, geen zoekresultaten), Tripadvisor weigert (403), Vrbo beperkt (429). De platforms blokkeren automatische toegang; dit is niet omzeild. Er zijn daarom **geen** concurrentiegegevens verzameld. Alternatief: jij levert 5–10 links of screenshots van concurrenten in Cumbuco, of we gebruiken lokale pousada-sites zodra de domeinen bekend zijn.
+
+## Deel 2: gemeten in de browser (Playwright, 1440×900 en 390×844)
+**Beperking:** de beeld- en videodomeinen (CDN's) van deze sites staan niet in de toegestane hosts. Hero-fotografie ontbreekt dus in de screenshots en bytes/laadtijden zijn **niet representatief**. Alleen navigatie, typografie, opbouw en labels zijn betrouwbaar. Screenshots: `docs/research/screens/` (Aman, Soneva, Belmond; Belmond-mobiel toont een foutmelding door de geblokkeerde video).
+
+| Site | Typografie (gemeten) | Navigatie | Primaire actie |
+|---|---|---|---|
+| Aman | Lyon Display (serif) | Hamburger-menu + zoeken, logo midden | "Reserve", vaste donkere knop rechtsboven |
+| Belmond | Gotham (sans) + Sebenta (serif) koppen | Brede menu's: Destinations, Hotels, Trains, Lodges… | "Find Booking" |
+| Soneva | Scto Grotesk (sans) + Moulin (serif) koppen | Alleen "Menu" links, logo midden | "Book" + zoekbalk (bestemming, data, gasten) in de hero |
+| CSS Design Awards | Open Sans | Eenvoudig: Home, Nominees, Winners, About | n.v.t. (galerij) |
+
+## Aanvullende lessen
+6. Vrijwel allemaal combineren een **serif voor koppen met een rustige sans** voor tekst. Wij kiezen dit als uitgangspunt, maar met een eigen, warmere serif (open-source, bv. uit Fontsource) om niet generiek te ogen.
+7. **Minimale navigatie**: Aman en Soneva verbergen alles achter één "Menu"; de boekactie blijft zichtbaar. Voor één huis volstaat een korte, altijd zichtbare navigatie.
+8. Een groot **lege/donkere ruimte rond één zin** (Soneva) werkt rustig, maar de hero zonder beeld laat zien dat tekst alleen niet draagt: Casa Amar heeft echte foto's nodig.
+9. Belmond toont een kapotte hero bij falende video: **altijd een foto-fallback** (poster) voor video's.
+
+## Nog niet gedaan
+Mobbin, Webflow Showcase, de geblokkeerde sites, volledige reserveringsflows, concurrenten in Cumbuco. Zie open vraag aan de eigenaar.
