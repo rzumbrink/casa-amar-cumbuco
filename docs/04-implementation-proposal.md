@@ -1,18 +1,18 @@
-# 04 – Implementatievoorstel (wacht op goedkeuring)
+# 04 – Implementatievoorstel verkoopsite (wacht op goedkeuring)
 
-**Aanbevolen aanpak:** statische, snelle site (zoals Belivê: build-script, content los van opmaak, geen zware framework-afhankelijkheid) of Astro; Next.js/React alleen als interactiviteit het rechtvaardigt. Reden: LCP en kosten. Te beslissen door de eigenaar.
+**Aanpak:** lichte statische site (zoals Belivê: één contentbestand per taal, build-script, geen zware framework-afhankelijkheden). Next.js/React alleen als echt nodig.
 
-## Structuur
-Home, The Stay, Gallery, Amenities, Discover Cumbuco (+ lokale gids), Availability & Booking, FAQ, Contact, Privacy, Booking Terms. Reviews alleen met echte, toegestane beoordelingen.
+## Pagina's
+Eén lange pagina per taal (pt-BR, EN), plus Privacy. Eventueel aparte pagina met foto's/plattegrond en een brochure-PDF.
 
-## Techniek (selectief)
-Playwright + axe-core + Lighthouse (aanwezig/gratis), sharp (beeldvarianten), iCal-import, Leaflet/OpenStreetMap voor kaart (gratis), Intl voor locale. Niet nu geïnstalleerd.
+## Techniek (selectief, nog niets geïnstalleerd)
+Playwright + axe-core + Lighthouse voor tests, sharp voor beeldvarianten (AVIF/WebP), Intl voor valuta/datum, optioneel Leaflet/OpenStreetMap voor locatiekaart (alleen globale ligging als adres privé blijft).
 
 ## Hosting
-Vercel/GitHub Pages/Cloudflare Pages op gratis plan; domein is mogelijk een kostenpost → vraag toestemming.
+Gratis plan (Vercel/Cloudflare Pages/GitHub Pages); domein kan kosten: vraag toestemming.
 
 ## Planning
-1. Feiten + beeldmateriaal van eigenaar. 2. Onderzoek (na netwerktoegang). 3. Mock-ups concepten. 4. Keuze. 5. Bouw op aparte branch. 6. QA en scorecard. 7. Goedkeuring livegang.
+1. Feiten + foto's van eigenaar. 2. Keuze concept. 3. Mock-ups. 4. Bouw op aparte branch. 5. QA. 6. Goedkeuring en livegang.
 
 ## Goedkeuring nodig voor
-Installeren van tools, broncode, branches voor de site, integraties, hosting/domein, livegang.
+Tools installeren, broncode, site-branches, integraties (formulier), domein/hosting, livegang.
