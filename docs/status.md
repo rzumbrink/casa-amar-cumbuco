@@ -9,6 +9,7 @@
 | Strategie, concepten, voorstel | Voorlopig voorgesteld |
 | Merkidentiteit, design system, componenten | Niet gemaakt |
 | Website | **Niet gebouwd** – wacht op goedkeuring |
-| SEO-, content-, integratie-, beveiligings-, deployment- en rollbackdocumentatie | Nog te schrijven |
+| Merkrichting en tokens (docs/brand) | Voorgesteld, niet goedgekeurd |
+| SEO-, boekings-/integratie-, meet-/privacy-/beveiligings-, test- en operationsdocumentatie (docs/06–10) | Geschreven als voorstel |
 | Tests/Lighthouse | Niet uitgevoerd |
 | Kosten tot nu toe | R$ 0,00 |
