@@ -29,3 +29,6 @@ Alleen **HTML-bronnen van de homepage** zijn gelezen (titel, beschrijving, struc
 
 ## Nog te doen
 Visuele analyse met Playwright-screenshots (desktop + mobiel) van bereikbare sites; Mobbin, Webflow en CSS Design Awards; concurrenten in Cumbuco (Booking.com en lokale sites vereisen extra hosts); de geblokkeerde sites of schermafbeeldingen van jou.
+
+## Update: concurrentieplatforms
+Toegestaan gemaakt: Booking.com, Tripadvisor (BR), Vrbo. Resultaat: Booking.com geeft een kort antwoord (202, ~9 kB, geen zoekresultaten), Tripadvisor weigert (403), Vrbo beperkt (429). De platforms blokkeren automatische toegang; dit is niet omzeild. Er zijn daarom **geen** concurrentiegegevens verzameld. Alternatief: jij levert 5–10 links of screenshots van concurrenten in Cumbuco, of we gebruiken lokale pousada-sites zodra de domeinen bekend zijn.
